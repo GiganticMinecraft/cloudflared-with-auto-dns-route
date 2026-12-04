@@ -1,7 +1,7 @@
 FROM mikefarah/yq:4.54.3 AS yq
 FROM cloudflare/cloudflared:2026.11.1 AS cloudflared-binary
 
-FROM alpine:3.24
+FROM alpine:3.25
 
 COPY --from=cloudflared-binary /usr/local/bin/cloudflared /usr/local/bin/
 
